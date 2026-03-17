@@ -1,9 +1,9 @@
 package com.morotti.gerenciamento_produtos.repository;
 
-import com.morotti.gerenciamento_produtos.entity.ProdutosEntity;
+import com.morotti.gerenciamento_produtos.entity.ProdutoEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 @Repository
-public interface ProdutoRepository extends JpaRepository<ProdutosEntity, Long> {
+public interface ProdutoRepository extends JpaRepository<ProdutoEntity, Long> {
 }

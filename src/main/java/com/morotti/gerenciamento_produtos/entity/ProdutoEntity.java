@@ -6,7 +6,7 @@ import java.math.BigDecimal;
 
 @Entity(name = "Produto")
 @Table(name = "tp_produto")
-public class ProdutosEntity {
+public class ProdutoEntity {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
